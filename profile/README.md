@@ -63,6 +63,8 @@ The following sections group the repositories by topic to make navigation easier
 
 | Repository | Description |
 |---|---|
+| [KITScenes Multimodal](https://kitscenes.com/multimodal/) | A high fidelity sensor suite and the most complete HD maps of any public autonomous driving dataset. [API](https://github.com/KIT-MRT/kitscenes) |
+| [KITScenes LongTail](https://kitscenes.com/longtail/) | Long-tail driving scenarios with expert reasoning traces for evaluating vision-language and action models. |
 | [KITTI Vision Benchmark Suite](http://www.cvlibs.net/datasets/kitti) | Benchmarks for stereo, optical flow, visual odometry, 3D object detection and tracking. |
 | [INTERACTION Dataset](https://interaction-dataset.com/) | Naturalistic motions of traffic participants in highly interactive driving scenarios from various countries. |
 | [RAIL-BENCH_toolkit](https://github.com/KIT-MRT/RAIL-BENCH_toolkit) | Official toolkit for the RAIL-BENCH benchmark suite. |
