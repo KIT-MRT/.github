@@ -68,6 +68,7 @@ The following sections group the repositories by topic to make navigation easier
 | [KITTI Vision Benchmark Suite](http://www.cvlibs.net/datasets/kitti) | Benchmarks for stereo, optical flow, visual odometry, 3D object detection and tracking. |
 | [INTERACTION Dataset](https://interaction-dataset.com/) | Naturalistic motions of traffic participants in highly interactive driving scenarios from various countries. |
 | [RAIL-BENCH_toolkit](https://github.com/KIT-MRT/RAIL-BENCH_toolkit) | Official toolkit for the RAIL-BENCH benchmark suite. |
+| [nuPlan language routing dataset](https://github.com/KIT-MRT/nuplan-natural-language-routing-dataset) | Natural route descriptions for nuPlan scenarios based on OSRM. |
 | [can_we_trust_our_maps](https://github.com/KIT-MRT/can_we_trust_our_maps) | Map validation and verification dataset annotated from aerial imagery (ITSC 2018). |
 | [Karlsruhe Object Dataset 2011](http://www.cvlibs.net/datasets/karlsruhe_objects/) | ~1000 images with bounding boxes and orientation labels for cars and pedestrians. |
 | [Karlsruhe Stereo Video Sequences](http://www.cvlibs.net/datasets/karlsruhe_sequences/) | High-quality rectified stereo sequences recorded from a vehicle in Karlsruhe with GPS/IMU ground truth. |
